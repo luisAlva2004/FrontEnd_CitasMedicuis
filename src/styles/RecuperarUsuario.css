@@ -1,0 +1,484 @@
+/*Inicio*/
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #e9f0ee;
+  color: #333;
+
+    background: linear-gradient(to bottom, #f0fdfc, #e6f5f3);
+
+}
+
+/*Inicio de Encabezado*/
+header {
+  background-color: #ccebe7;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px 25px;
+}
+
+.navbar {
+  background: linear-gradient(to bottom, #e6f5f3, #f0fdfc); /* Suave difuminado */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+}
+
+.logo-img {
+  height: 80px;
+  object-fit: contain;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/*Fin de Encabezado*/
+
+
+/*INICIO RUTA DE NAVEGACION*/
+.breadcrumb {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem; /* Aumentamos la letra */
+  color: #91c5c5;
+  padding: 0.3rem 1rem; /* Reducimos el padding */
+  background-color: #f3f8f8;
+  border-radius: 6px;
+  margin: 0.5rem auto;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: #1e8553;
+  text-decoration: none;
+  margin: 0 0.25rem;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: #28a96a;
+}
+/*FIN RUTA DE NAVEGACION*/
+
+
+/*Cambio de contraseña*/
+.recuperar-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9fcfc;
+  border: 1px solid #ccebe7;
+  border-radius: 4px;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.recuperar-container h2 {
+  background-color: #1f5d52;
+  color: white;
+  padding: 0.8rem;
+  margin: -2rem -2rem 1.5rem;
+  border-bottom: 4px solid #ccebe7;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  font-size: 1.5rem;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #2e7d6f;
+  font-weight: 500;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.input-campo {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ccebe7;
+  background-color: white;
+  font-size: 1rem;
+  color: #004d40;
+  font-family: inherit;
+}
+
+.input-campo:focus {
+  outline: none;
+  border-color: #1e8553;
+  box-shadow: 0 0 5px rgba(30, 133, 83, 0.2);
+}
+
+.boton-principal {
+  padding: 0.9rem;
+  background-color: #2e7d6f;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.boton-principal:hover {
+  background-color: #1f5d52;
+}
+
+.oculto {
+  display: none;
+}
+/*Cambio de contraseña*/
+
+
+
+/*INICIO DE INFO DE CONTACTO*/
+.quienes-somos {
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #a8dedd, #ffffff);
+  font-family: 'Poppins', sans-serif;
+}
+
+.quienes-somos .contenido {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  align-items: center;
+}
+
+.quienes-somos .texto {
+  flex: 1;
+}
+
+.quienes-somos h2 {
+  font-size: 2rem;
+  color: #083c5e;
+  margin-bottom: 1rem;
+}
+
+.quienes-somos p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.quienes-somos .imagen {
+  flex: 1;
+  text-align: center;
+}
+
+.quienes-somos .imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.contacto {
+  background-color: #e7f2f8;
+  padding: 4rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contenedor-contacto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: space-between;
+}
+
+.info-contacto, .formulario-contacto {
+  flex: 1;
+  min-width: 150px;
+}
+
+.info-contacto h2, .formulario-contacto h3 {
+  color: #083c5e;
+  margin-bottom: 1rem;
+}
+
+.info-contacto p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.boton-secundario {
+  background-color: transparent;
+  border: 2px solid #2e7d6f;
+  color: #2e7d6f;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-secundario:hover {
+  background-color: #e0f2f1;
+}
+
+
+/*FIN DE INFO DE CONTACTO*/
+
+
+
+
+
+
+/* === Estilos para el toggle === 
+.modo-oscuro-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 10px 20px;
+  gap: 10px;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #ccc;
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 4px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #2196f3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+/* Inicio - Modo Oscuro 
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #121212;
+  color: #e0e0e0;
+  background: linear-gradient(to bottom, #1c1c1c, #121212);
+}
+
+/* Encabezado 
+header {
+  background-color: #1e1e1e;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+  padding: 10px 25px;
+}
+
+.navbar {
+  background: linear-gradient(to bottom, #2c2c2c, #1e1e1e);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0px 2px 4px rgba(255, 255, 255, 0.05);
+}
+
+.logo-img {
+  height: 80px;
+  object-fit: contain;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Ruta de navegación 
+.breadcrumb {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #9de0dd;
+  padding: 0.3rem 1rem;
+  background-color: #1e1e1e;
+  border-radius: 6px;
+  margin: 0.5rem auto;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: #63f1c2;
+  text-decoration: none;
+  margin: 0 0.25rem;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: #2ae49e;
+}
+
+/* Contenedor de recuperación 
+.recuperar-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  border-radius: 4px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.05);
+}
+
+.recuperar-container h2 {
+  background-color: #2e7d6f;
+  color: #ffffff;
+  padding: 0.8rem;
+  margin: -2rem -2rem 1.5rem;
+  border-bottom: 4px solid #45b3a3;
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+  font-size: 1.5rem;
+}
+
+.subtitulo {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: #88f7e3;
+  font-weight: 500;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.input-campo {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #45b3a3;
+  background-color: #2b2b2b;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.input-campo:focus {
+  outline: none;
+  border-color: #63f1c2;
+  box-shadow: 0 0 5px rgba(99, 241, 194, 0.4);
+}
+
+.boton-principal {
+  padding: 0.9rem;
+  background-color: #45b3a3;
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.boton-principal:hover {
+  background-color: #2e7d6f;
+}
+
+.oculto {
+  display: none;
+}
+
+/* Quienes Somos 
+.quienes-somos {
+  padding: 4rem 2rem;
+  background: linear-gradient(to right, #2c2c2c, #121212);
+  font-family: 'Poppins', sans-serif;
+}
+
+.quienes-somos h2 {
+  font-size: 2rem;
+  color: #9de0dd;
+  margin-bottom: 1rem;
+}
+
+.quienes-somos p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #cccccc;
+}
+
+.quienes-somos .imagen img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.1);
+}
+
+/* Contacto 
+.contacto {
+  background-color: #1c1c1c;
+  padding: 4rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.info-contacto h2, .formulario-contacto h3 {
+  color: #63f1c2;
+  margin-bottom: 1rem;
+}
+
+.info-contacto p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+*/

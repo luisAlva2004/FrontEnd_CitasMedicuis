@@ -1,0 +1,62 @@
+/* Igual estilo que otras pantallas */
+
+.formulario-creacion {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.formulario-creacion h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #023c40;
+}
+
+.registro-form {
+  background-color: #f9fdfd;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.registro-form input[type="text"],
+.registro-form input[type="email"],
+.registro-form input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 8px auto;
+  border: none;
+  background-color: #d4f6f3;
+  border-radius: 6px;
+  display: block;
+}
+
+.registro-form input::placeholder {
+  color: #555;
+}
+
+.subtitulo {
+  display: block;
+  font-weight: bold;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #03444b;
+}
+
+.btn-crear-cuenta {
+  background-color: #2e7d6f;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  margin-top: 1.5rem;
+}
+
+.btn-crear-cuenta:hover {
+  background-color: #1f5d52;
+}

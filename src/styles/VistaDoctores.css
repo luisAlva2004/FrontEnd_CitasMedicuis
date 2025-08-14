@@ -1,0 +1,221 @@
+/*Inicio*/
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f6f9f8;
+  color: #333;
+}
+
+/*Encabezado*/
+header {
+  background-color: #ccebe7;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px 25px;
+}
+
+.navbar {
+  background: linear-gradient(to bottom, #e6f5f3, #f0fdfc); /* Suave difuminado */
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+}
+
+.nav-links {
+  display: flex;
+  gap: 3rem; /* Espaciado entre los links */
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00a896; /* Tono que combina con el logo */
+}
+
+.login-button {
+  background-color: #6fd3a9;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+  background-color: #4fbf91;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.logo-img {
+  height: 80px;
+}
+
+
+
+/*RUTA DE NAVEGACION*/
+.breadcrumb {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem; /* Aumentamos la letra */
+  color: #666;
+  padding: 0.3rem 1rem; /* Reducimos el padding */
+  background-color: #f4f7f5;
+  border-radius: 6px;
+  margin: 0.5rem auto;
+  max-width: 1200px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: #1e8553;
+  text-decoration: none;
+  margin: 0 0.25rem;
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: #28a96a;
+}
+
+
+
+/* Sección Nuestros Doctores */
+.nuestros-doctores {
+  padding: 4rem 2rem;
+  background-color: #ccebe7;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.nuestros-doctores h2 {
+  font-size: 2rem;
+  color: #083c5e;
+  margin-bottom: 2rem;
+}
+
+.contenedor-doctores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.doctor {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.doctor:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.doctor img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.doctor h3 {
+  margin: 0.5rem 0;
+  font-size: 1.25rem;
+  color: #0e8f9d;
+}
+
+.doctor p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+
+
+
+
+.contacto {
+  background-color: #e7f2f8;
+  padding: 4rem 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contenedor-contacto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  justify-content: space-between;
+}
+
+.info-contacto, .formulario-contacto {
+  flex: 1;
+  min-width: 150px;
+}
+
+.info-contacto h2, .formulario-contacto h3 {
+  color: #083c5e;
+  margin-bottom: 1rem;
+}
+
+.info-contacto p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.formulario-contacto form {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+  margin-bottom: 1rem;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 0.5rem;
+}
+
+.formulario-contacto button {
+  padding: 0.75rem;
+  background-color: #0e8f9d;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.formulario-contacto button:hover {
+  background-color: #0a6f7c;
+}
+
+.pop {
+  animation: popIn 0.8s ease-out forwards;
+}
+
+.fade {
+  animation: fadeInUp 0.8s ease-out forwards;
+}

@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0fdfc;
+  margin: 0;
+}
+
+.navbar {
+  background: linear-gradient(to bottom, #e6f5f3, #f0fdfc);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-img {
+  height: 80px;
+  object-fit: contain;
+}
+
+.breadcrumb {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: #91c5c5;
+  padding: 0.3rem 1rem;
+  background-color: #f3f8f8;
+  border-radius: 6px;
+  margin: 0.5rem auto;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: #1e8553;
+  text-decoration: none;
+  margin-right: 0.5rem;
+}
+
+.panel-admin {
+  padding: 2rem;
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+.panel-admin h2 {
+  color: #03444b;
+  font-size: 2rem;
+}
+
+.panel-admin p {
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.acciones button {
+  margin: 10px;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background-color: #2e7d6f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.acciones button:hover {
+  background-color: #1f5d52;
+}
+
+.cargando {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-top: 100px;
+  color: #555;
+}
+
+.btn-logout {
+  margin-left: auto;
+  padding: 6px 12px;
+  font-weight: bold;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background-color: #c9302c;
+}

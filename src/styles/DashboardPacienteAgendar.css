@@ -1,0 +1,350 @@
+/*Inicio*/
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #e9f0ee;
+    color: #333;
+  
+      background: linear-gradient(to bottom, #f0fdfc, #e6f5f3);
+  
+  }
+  
+  /*Inicio de Encabezado*/
+  header {
+    background-color: #ccebe7;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px 25px;
+  }
+  
+  .navbar {
+    background: linear-gradient(to bottom, #e6f5f3, #f0fdfc); /* Suave difuminado */
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+  }
+  
+  .logo-img {
+    height: 80px;
+  }
+  
+  .spacer {
+    flex: 1;
+  }
+  
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .logo-img {
+    height: 45px;
+  }
+  
+  .spacer {
+    flex: 1;
+  }
+  
+  .user-menu-container {
+    position: absolute;
+    right: 2rem;
+  }
+  
+  .user-menu-btn {
+    background-color: transparent;
+    border: none;
+    font-size: 1.6rem;
+    color: #2e7d6f;
+    cursor: pointer;
+  }
+  
+  .user-dropdown {
+    position: absolute;
+    right: 0;
+    top: 130%;
+    background-color: white;
+    border: 1px solid #ccebe7;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    min-width: 180px;
+    z-index: 1000;
+  }
+  
+  .user-dropdown a {
+    padding: 0.8rem 1rem;
+    color: #2e7d6f;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 1px solid #e6f0ee;
+    transition: background-color 0.3s ease;
+  }
+  
+  .user-dropdown a:last-child {
+    border-bottom: none;
+  }
+  
+  .user-dropdown a:hover {
+    background-color: #e6f0ee;
+  }
+  
+  .oculto {
+    display: none;
+  }
+  /*Fin de Encabezado*/
+
+
+
+/*========== Formulario Agendar Cita ==========*/
+.formulario-creacion {
+    padding: 2rem;
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  .formulario-creacion h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    color: #023c40;
+  }
+  
+  .registro-form {
+    background-color: #f9fdfd;
+    padding: 2rem;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+  }
+  
+  .registro-form input[type="text"],
+  .registro-form input[type="date"],
+  .registro-form input[type="time"],
+  .registro-form select {
+    width: 90%;
+    padding: 10px;
+    margin: 8px auto;
+    border: none;
+    background-color: #d4f6f3;
+    border-radius: 6px;
+    display: block;
+  }
+  
+  .registro-form label {
+    display: block;
+    text-align: left;
+    margin: 0.5rem 0 0.2rem 1.5rem;
+    font-weight: bold;
+    color: #03444b;
+  }
+  
+  .btn-crear-cuenta {
+    background-color: #2e7d6f;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+    width: 90%;
+  }
+  
+  .btn-crear-cuenta:hover {
+    background-color: #1f5d52;
+  }
+  
+
+
+  
+/*Inicio de quines somos*/
+.contact-section {
+    background: linear-gradient(to bottom, #e6f8f5, #f5fdfc);
+    padding: 2rem;
+    border-radius: 1rem;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+  }
+  
+  .contact-step {
+    background-color: #d4f3ec;
+    color: #333;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+    font-size: 1rem;
+  }
+  
+  .contact-step:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+  }
+  
+  .contact-step h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .contact-step p {
+    font-size: 0.95rem;
+    color: #555;
+  }
+  
+  
+  .faq-section {
+    background: linear-gradient(to bottom, #e6f8f5, #f5fdfc);
+    padding: 2rem;
+    border-radius: 1rem;
+    font-family: 'Poppins', sans-serif;
+    max-width: 800px;
+    margin: auto;
+  }
+  
+  .faq-item {
+    background-color: #d4f3ec;
+    border-radius: 1rem;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  }
+  
+  .faq-question {
+    cursor: pointer;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #222;
+  }
+  
+  .faq-answer {
+    padding: 0 1.5rem 1rem;
+    display: none;
+    font-size: 0.95rem;
+    color: #444;
+  }
+  
+  .faq-item.open .faq-answer {
+    display: block;
+  }
+  
+  .faq-icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .faq-item.open .faq-icon {
+    transform: rotate(45deg); /* transforma ➕ en ➖ si usas un + ícono */
+  }
+  
+  .contacto {
+    background-color: #e7f2f8;
+    padding: 4rem 2rem;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .contenedor-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3rem;
+    justify-content: space-between;
+  }
+  
+  .info-contacto, .formulario-contacto {
+    flex: 1;
+    min-width: 150px;
+  }
+  
+  .info-contacto h2, .formulario-contacto h3 {
+    color: #083c5e;
+    margin-bottom: 1rem;
+  }
+  
+  .info-contacto p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+  }
+  
+  .formulario-contacto form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .formulario-contacto input,
+  .formulario-contacto textarea {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 0.5rem;
+  }
+  
+  .formulario-contacto button {
+    padding: 0.75rem;
+    background-color: #0e8f9d;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .formulario-contacto button:hover {
+    background-color: #0a6f7c;
+  }
+  
+  .pop {
+    animation: popIn 0.8s ease-out forwards;
+  }
+  
+  .fade {
+    animation: fadeInUp 0.8s ease-out forwards;
+  }
+  
+  .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 3rem auto; /* mayor separación vertical */
+  }
+  
+  .tab-btn {
+    background-color: #5b9695; /* verde principal */
+    color: #ffffff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    align-self: center;
+  }
+  
+  .tab-btn:hover {
+    background-color: #a8dedd; /* verde más claro al hacer hover */
+    transform: translateY(-2px);
+  }
+  
+  .tab-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(40, 169, 106, 0.3);
+  }
+  /*Inicio de quines somos*/

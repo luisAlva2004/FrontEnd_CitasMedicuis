@@ -1,0 +1,76 @@
+/* Basado en el estilo de CrearUsuario.css */
+
+.formulario-creacion {
+  padding: 2rem;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.formulario-creacion h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #023c40;
+}
+
+.registro-form {
+  background-color: #f9fdfd;
+  padding: 2rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.registro-form input[type="text"],
+.registro-form input[type="tel"],
+.registro-form input[type="email"],
+.registro-form input[type="number"],
+.registro-form input[type="password"] {
+  width: 90%;
+  padding: 10px;
+  margin: 8px auto;
+  border: none;
+  background-color: #d4f6f3;
+  border-radius: 6px;
+  display: block;
+  font-family: inherit;
+  color: #333;
+}
+
+.registro-form input[type="tel"] {
+  font-family: monospace;
+}
+
+.registro-form small {
+  font-size: 0.8rem;
+  color: #555;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  display: block;
+  font-weight: bold;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #03444b;
+}
+
+.btn-crear-cuenta {
+  background-color: #2e7d6f;
+  color: white;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  width: 95%;
+  margin-top: 20px;
+}
+
+.btn-crear-cuenta:hover {
+  background-color: #1f5d52;
+}
